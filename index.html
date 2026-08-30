@@ -2,67 +2,46 @@
 <html lang="ja">
 <head>
     <meta charset="UTF-8">
-    <title>My Profile</title>
-    <style>
-        /* CSS：見た目の設定 */
-        body {
-            font-family: "Helvetica Neue", Arial, sans-serif;
-            line-height: 1.6;
-            color: #333;
-            max-width: 600px;
-            margin: 40px auto; /* 画面の真ん中に寄せる */
-            padding: 20px;
-            background-color: #fafafa;
-        }
-        .card {
-            background: white;
-            padding: 30px;
-            border-radius: 15px; /* 角を丸くする */
-            box-shadow: 0 4px 15px rgba(0,0,0,0.1); /* ふわっとした影 */
-        }
-        h1 {
-            color: #007bff;
-            border-bottom: 2px solid #007bff;
-            padding-bottom: 10px;
-        }
-        .hobby-list {
-            background: #e9ecef;
-            padding: 15px;
-            border-radius: 8px;
-            list-style: none; /* 点を消す */
-        }
-        .link-button {
-            display: inline-block;
-            background: #007bff;
-            color: white;
-            padding: 10px 20px;
-            text-decoration: none;
-            border-radius: 5px;
-            margin-top: 20px;
-        }
-        .link-button:hover {
-            background: #0056b3; /* マウスを乗せた時の色 */
-        }
-    </style>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>じおんのポートフォリオ</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <div class="container">
+        <!-- アイコン画像（必要に応じて画像ファイル名やURLに変更してください） -->
+        <img src="https://via.placeholder.com/150" alt="プロフィール画像" class="avatar">
+        
+        <!-- 名前・肩書 -->
+        <h1>じおん</h1>
+        <p class="subtitle">個人開発者</p>
 
-    <div class="card">
-        <h1>自己紹介</h1>
-        <p>こんにちは！ホームページ作成の勉強を始めたばかりの初心者です。</p>
+        <!-- 自己紹介文 -->
+        <section class="section">
+            <h2>About Me</h2>
+            <p>個人開発者として日々アプリやWebサイトを作っています。よろしくお願いします！</p>
+        </section>
 
-        <h3>好きなこと</h3>
-        <ul class="hobby-list">
-            <li>💻 プログラミング（HTML/CSS/Java/Script）</li>
-            <li>🎮 ゲーム</li>
-            <li>🔧 サーバーいじり</li>
-        </ul>
+        <!-- 使用言語・スキル -->
+        <section class="section">
+            <h2>Skills / Languages</h2>
+            <ul>
+                <li>Java</li>
+                <li>HTML / CSS</li>
+                <li>その他（JavaScript など）</li>
+            </ul>
+        </section>
 
-        <h3>これからの目標</h3>
-        <p>まずはGitHubを使いこなして、かっこいいサイトを作れるようになりたいです！</p>
-
-        <a href="https://jion3325.github.io/kakuseikyuudokkiri/" class="link-button">GitHubを見に行く</a>
+        <!-- リンク集 -->
+        <section class="section links-section">
+            <h2>Links</h2>
+            <div class="link-buttons">
+                <a href="https://github.com/jion328" target="_blank" class="btn github">GitHub</a>
+                <a href="https://www.youtube.com/@user-sutoserver" target="_blank" class="btn youtube">YouTube</a>
+                <a href="https://discord.gg/sU53spJyA" target="_blank" class="btn discord">Discord鯖 1</a>
+                <a href="https://discord.gg/bkQJsPnQJ" target="_blank" class="btn discord">Discord鯖 2</a>
+                <a href="https://line.me/ti/p/2TfYrAY72V" target="_blank" class="btn line">LINE</a>
+            </div>
+        </section>
     </div>
-
 </body>
 </html>
